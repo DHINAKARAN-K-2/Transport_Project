@@ -1,45 +1,61 @@
-function Services() {
+import {
+  FaTruck,
+  FaWarehouse,
+  FaShippingFast,
+} from "react-icons/fa";
 
-  const services = [
-    {
-      title: "Truck Transport",
-      desc: "Fast delivery across cities"
-    },
-    {
-      title: "Cargo Service",
-      desc: "Secure cargo handling"
-    },
-    {
-      title: "Warehouse",
-      desc: "Safe storage facilities"
-    }
-  ];
+const services = [
+  {
+    title: "Freight Transport",
+    icon: <FaTruck />,
+  },
+  {
+    title: "Warehouse Solutions",
+    icon: <FaWarehouse />,
+  },
+  {
+    title: "Express Delivery",
+    icon: <FaShippingFast />,
+  },
+];
 
+const Services = () => {
   return (
-    <section className="py-20 text-center">
+    <section className="py-20 bg-gray-100"
+    id="services" >
 
-      <h2 className="text-4xl font-bold mb-10">
-        Our Services
-      </h2>
+      <div className="max-w-7xl mx-auto px-6">
 
-      <div className="flex justify-center gap-10 flex-wrap">
+        <h2 className="text-center text-4xl font-bold mb-12">
+          Our Services
+        </h2>
 
-        {services.map((item, index) => (
-          <div
-            key={index}
-            className="w-64 shadow-lg p-6 rounded-lg"
-          >
-            <h3 className="text-2xl font-semibold mb-3">
-              {item.title}
-            </h3>
+        <div className="grid md:grid-cols-3 gap-8">
 
-            <p>{item.desc}</p>
-          </div>
-        ))}
+          {services.map((service, index) => (
+            <div
+              key={index}
+              className="bg-white p-8 rounded-2xl shadow-lg hover:-translate-y-3 duration-300"
+            >
+              <div className="text-5xl text-orange-500 mb-4">
+                {service.icon}
+              </div>
 
+              <h3 className="text-2xl font-bold">
+                {service.title}
+              </h3>
+
+              <p className="text-gray-600 mt-3">
+                Professional transportation and logistics
+                solutions for businesses.
+              </p>
+            </div>
+          ))}
+
+        </div>
       </div>
     </section>
   );
-}
+};
 
 export default Services;
