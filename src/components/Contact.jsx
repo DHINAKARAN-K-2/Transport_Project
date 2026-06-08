@@ -10,7 +10,7 @@ const Contact = () => {
   return (
     <section
       id="contact"
-      className="py-24 bg-gradient-to-br from-slate-50 to-white"
+    className="py-16 md:py-24 bg-gradient-to-br from-slate-50 to-white"
     >
       <div className="max-w-7xl mx-auto px-6">
 
@@ -26,17 +26,17 @@ const Contact = () => {
             CONTACT US
           </span>
 
-          <h2 className="text-5xl font-bold text-dark mt-3">
+          <h2 className="text-3xl md:text-5xl font-bold text-dark mt-3">
             Get In Touch
           </h2>
 
-          <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
+          <p className="text-gray-600 mt-4 max-w-2xl mx-auto text-sm md:text-base px-2">
             Need transportation or logistics solutions?
             Contact our team today and get a free quote.
           </p>
         </motion.div>
 
-        <div className="grid lg:grid-cols-2 gap-12">
+        <div className="grid lg:grid-cols-2 gap-8 md:gap-12">
 
           {/* Left Side */}
 
@@ -47,15 +47,15 @@ const Contact = () => {
             className="space-y-8"
           >
 
-            <div className="glass p-6 rounded-3xl shadow-lg">
+            <div className="glass p-4 md:p-6 rounded-3xl shadow-lg">
               <div className="flex items-center gap-4">
-                <FaPhoneAlt className="text-primary text-2xl" />
+                <FaPhoneAlt className="text-primary text-xl md:text-2xl" />
 
                 <div>
-                  <h3 className="font-bold text-lg">
+                  <h3 className="font-bold text-base md:text-lg">
                     Phone Number
                   </h3>
-                  <p className="text-gray-600">
+                  <p className="text-gray-600 text-sm md:text-base">
                     +91 98765 43210
                   </p>
                 </div>
@@ -96,7 +96,7 @@ const Contact = () => {
               href="https://wa.me/919876543210"
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-3 bg-green-500 text-white px-8 py-4 rounded-full hover:scale-105 duration-300"
+              className="inline-flex items-center gap-2 md:gap-3 bg-green-500 text-white px-5 md:px-8 py-3 md:py-4 rounded-full text-sm md:text-base w-full sm:w-auto justify-center"
             >
               <FaWhatsapp />
               WhatsApp Us
@@ -110,7 +110,7 @@ const Contact = () => {
             initial={{ opacity: 0, x: 60 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
-            className="glass rounded-3xl p-8 shadow-xl"
+           className="glass rounded-3xl p-5 md:p-8 shadow-xl"
           >
 
             <form className="space-y-6">
@@ -119,7 +119,7 @@ const Contact = () => {
                 <input
                   type="text"
                   placeholder="Your Name"
-                  className="w-full p-4 rounded-xl border border-gray-200 outline-none focus:border-primary"
+                  className="w-full p-3 md:p-4 rounded-xl border border-gray-200 text-sm md:text-base outline-none focus:border-primary"
                 />
               </div>
 
@@ -127,7 +127,7 @@ const Contact = () => {
                 <input
                   type="email"
                   placeholder="Email Address"
-                  className="w-full p-4 rounded-xl border border-gray-200 outline-none focus:border-primary"
+                   className="w-full p-3 md:p-4 rounded-xl border border-gray-200 text-sm md:text-base outline-none focus:border-primary"
                 />
               </div>
 
@@ -135,7 +135,7 @@ const Contact = () => {
                 <input
                   type="tel"
                   placeholder="Phone Number"
-                  className="w-full p-4 rounded-xl border border-gray-200 outline-none focus:border-primary"
+                  className="w-full p-3 md:p-4 rounded-xl border border-gray-200 text-sm md:text-base outline-none focus:border-primary"
                 />
               </div>
 
@@ -143,13 +143,13 @@ const Contact = () => {
                 <textarea
                   rows="5"
                   placeholder="Your Message"
-                  className="w-full p-4 rounded-xl border border-gray-200 outline-none focus:border-primary"
+                  className="w-full p-3 md:p-4 rounded-xl border border-gray-200 text-sm md:text-base outline-none focus:border-primary"
                 />
               </div>
 
               <button
                 type="submit"
-                className="w-full bg-primary text-white py-4 rounded-xl font-semibold hover:scale-105 duration-300"
+                className="w-full bg-primary text-white py-3 md:py-4 rounded-xl text-sm md:text-base font-semibold hover:scale-105 duration-300"
               >
                 Send Message
               </button>
@@ -163,15 +163,13 @@ const Contact = () => {
         {/* Google Map */}
 
         <div className="mt-20 rounded-3xl overflow-hidden shadow-xl">
-          <iframe
-            title="map"
-            src="https://maps.google.com/maps?q=Salem%20Tamil%20Nadu&t=&z=13&ie=UTF8&iwloc=&output=embed"
-            width="100%"
-            height="450"
-            style={{ border: 0 }}
-            allowFullScreen=""
-            loading="lazy"
-          />
+         <iframe
+  title="map"
+  src="https://maps.google.com/maps?q=Salem%20Tamil%20Nadu&t=&z=13&ie=UTF8&iwloc=&output=embed"
+  className="w-full h-[250px] md:h-[450px]"
+  style={{ border: 0 }}
+  loading="lazy"
+/>
         </div>
 
       </div>

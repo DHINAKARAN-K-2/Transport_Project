@@ -45,11 +45,11 @@ const Fleet = () => {
             OUR FLEET
           </span>
 
-          <h2 className="text-5xl font-bold text-dark mt-3">
+         <h2 className="text-3xl md:text-5xl font-bold text-dark mt-3">
             Modern Transport Fleet
           </h2>
 
-          <p className="text-gray-600 mt-5 max-w-3xl mx-auto">
+          <p className="text-gray-600 mt-4 md:mt-5 max-w-3xl mx-auto text-sm md:text-base px-2">
             Our fleet is equipped with modern vehicles designed
             to handle transportation, logistics, and supply chain
             operations efficiently and safely.
@@ -58,7 +58,7 @@ const Fleet = () => {
 
         {/* Fleet Cards */}
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
 
           {fleetData.map((fleet, index) => (
             <motion.div
@@ -76,20 +76,20 @@ const Fleet = () => {
                 delay: index * 0.1,
               }}
               viewport={{ once: true }}
-              className="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 duration-300"
+              className="bg-white rounded-2xl overflow-hidden shadow-lg hover:shadow-2xl hover:-translate-y-2 duration-300"
             >
               <img
                 src={fleet.image}
                 alt={fleet.title}
-                className="w-full h-60 object-cover"
+               className="w-full h-28 md:h-60 object-cover"
               />
 
-              <div className="p-6">
-                <h3 className="text-xl font-bold text-dark mb-3">
+              <div className="p-3 md:p-6">
+               <h3 className="text-sm md:text-xl font-bold text-dark mb-2 md:mb-3">
                   {fleet.title}
                 </h3>
 
-                <p className="text-gray-600 text-sm leading-7">
+                <p className="text-gray-600 text-[11px] md:text-sm leading-4 md:leading-7">
                   {fleet.description}
                 </p>
               </div>
