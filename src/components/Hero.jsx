@@ -32,7 +32,7 @@ const Hero = () => {
             transition={{ duration: 0.8 }}
             className="text-center lg:text-left"
           >
-            <span className="inline-block bg-primary text-white py-2 rounded-full text-sm md:text-base font-medium">
+            <span className="inline-block bg-primary text-white px-3 py-2 rounded-full text-sm md:text-base font-medium">
               Trusted Logistics Partner
             </span>
 
