@@ -72,7 +72,7 @@ const Services = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="bg-white p-4 md:p-8 rounded-2xl shadow-lg hover:-translate-y-3 duration-300"
+              className="bg-white p-6 rounded-3xl shadow-lg hover:-translate-y-3 duration-300 h-full"
             >
               <div className="text-3xl md:text-5xl text-orange-500 mb-3 md:mb-4">
                 {service.icon}

@@ -4,7 +4,7 @@ const Quote = () => {
   return (
     <section
       id="quote"
-      className="py-24 bg-gradient-to-r from-secondary to-dark"
+      className="py-24 bg-linear-to-r from-slate-950 to-slate-900"
     >
       <div className="max-w-7xl mx-auto px-6">
 

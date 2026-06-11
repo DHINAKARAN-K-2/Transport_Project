@@ -7,19 +7,23 @@ const Hero = () => {
   return (
     <section
       id="home"
-      className="relative min-h-screen pt-20 overflow-hidden max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center"
+      className="relative min-h-[calc(100vh-5rem)] pt-20 overflow-hidden"
       style={{
         backgroundImage: `url(${heroBg})`,
         backgroundSize: "cover",
         backgroundPosition: "center",
       }}
     >
-      {/* Dark Overlay */}
-      <div className="absolute inset-0 bg-black/70"></div>
+      <div className="absolute inset-0 bg-slate-950/85"></div>
+      <div
+        className="absolute inset-0 pointer-events-none"
+        style={{
+          backgroundImage: "radial-gradient(circle at top right, rgba(255,122,24,0.18), transparent 20%)",
+        }}
+      ></div>
 
-      {/* Content */}
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center min-h-[90vh]">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-16 items-center min-h-[85vh] py-10">
 
           {/* Left Content */}
           <motion.div
@@ -41,23 +45,36 @@ const Hero = () => {
               Haulier Services
             </h1>
 
-            <p className="text-gray-200 mt-6 text-base md:text-lg leading-7 max-w-xl mx-auto lg:mx-0">
-              Fast, secure and efficient freight transportation
-              solutions for businesses across the country.
+            <p className="text-slate-200 mt-6 text-base md:text-lg leading-7 max-w-xl mx-auto lg:mx-0">
+              Fast, secure and efficient freight transportation solutions with smart logistics for businesses of all sizes.
             </p>
-           <div className="flex flex-wrap gap-4 mt-10 mb-5 justify-center lg:justify-start md:mb-10">
-  <div className="flex flex-col sm:flex-row gap-4 mt-8 justify-center lg:justify-start">
 
-    <button className="bg-primary text-white px-8 py-4 rounded-full hover:scale-105 duration-300">
-      Get Free Quote
-    </button>
+            <div className="mt-8 flex flex-wrap items-center justify-center gap-3 lg:justify-start">
+              <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm text-slate-100">
+                Fast delivery
+              </span>
+              <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm text-slate-100">
+                24/7 support
+              </span>
+              <span className="rounded-full border border-white/20 bg-white/10 px-4 py-2 text-sm text-slate-100">
+                Trusted fleet
+              </span>
+            </div>
 
-    <button className="border border-white px-8 py-4 rounded-full text-white hover:bg-white hover:text-black duration-300">
-      Our Services
-    </button>
-
-  </div>
-</div>
+            <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+              <a
+                href="#quote"
+                className="inline-flex items-center justify-center rounded-full bg-primary px-8 py-4 text-sm font-semibold text-white shadow-soft transition hover:bg-primary-dark"
+              >
+                Get Free Quote
+              </a>
+              <a
+                href="#services"
+                className="inline-flex items-center justify-center rounded-full border border-white/30 bg-white/10 px-8 py-4 text-sm font-semibold text-white transition hover:bg-white hover:text-slate-900"
+              >
+                Explore Services
+              </a>
+            </div>
           </motion.div>
 
           {/* Right Video */}
@@ -67,23 +84,14 @@ const Hero = () => {
               duration: 4,
               repeat: Infinity,
             }}
-            className="flex justify-center mt-8 lg:mt-0"
+            className="hidden lg:flex justify-center mt-8 lg:mt-0"
           >
             <video
               autoPlay
               muted
               loop
               playsInline
-              className="
-      w-full
-      max-w-sm
-      sm:max-w-md
-      md:max-w-lg
-      rounded-3xl
-      shadow-2xl
-      border
-      border-white/20
-    "
+              className="w-full max-w-lg rounded-4xl shadow-2xl border border-white/20"
             >
               <source src={video} type="video/mp4" />
             </video>
